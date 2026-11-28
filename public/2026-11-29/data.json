@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "NOV 29",
+  "dateSub": "SUNDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Argentina's bid to stop *Falklands* oil drilling rejected",
+      "desc": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but…",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Yale *scientists* may have found a shortcut to the anti-aging benefits of eating less",
+      "desc": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked…\nBlocking this protein could potentially mimic some of the benefits of eating less and help people…",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Dalal Street Week Ahead: Nifty faces crucial 26,000–26,300 hurdle; eyes further…\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Pensions and *benefits* services still down after 'cyber incident'",
+      "desc": "The UK's former chief technology officer says the Department for Work and Pensions may have been…",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "A defence fit for *relegation* - no Man Utd honeymoon for Pochettino",
+      "desc": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals…\nIs there a way out of this mess for the club?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
