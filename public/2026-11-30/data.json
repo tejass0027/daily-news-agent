@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "NOV 30",
+  "dateSub": "MONDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Israeli leadership rivals discuss *differences* but no more talks planned, reports say",
+      "desc": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the…",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "LSD and psilocybin leave *surprisingly* different marks on the brain",
+      "desc": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously…\nResearchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain…",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: RBI likely to raise rates by 50 bps in December policy: SBI Research\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Pensions and *benefits* services still down after 'cyber incident'",
+      "desc": "The UK's former chief technology officer says the Department for Work and Pensions may have been…",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Blatant *handball?* Foul? Hair pull? - Man City fury in Arsenal draw",
+      "desc": "Manchester City will make an official complaint about a number of key decisions in the loss to…\nWere they right?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
