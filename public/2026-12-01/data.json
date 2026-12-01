@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 01",
+  "dateSub": "TUESDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "US judge pauses planned firing squad *execution* of Fort Hood attacker",
+      "desc": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and…",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "600 years of collective happiness research points to one *surprisingly* simple secret",
+      "desc": "Drawing on 600 years of collective research, leading happiness scientists have identified strong…\nTheir findings suggest that happiness can be cultivated through meaningful activities, gratitude,…",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Oil edges higher as Mideast disruptions counter supply glut concern\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "How gaming chip maker Nvidia became an AI giant worth *trillions* – in charts",
+      "desc": "In just a few years, the chipmaker has grown to become one of the world's most important technology…\nThe BBC breaks down its spectacular rise.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Man City contact Pro Ref over five *incidents* in Arsenal draw",
+      "desc": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
