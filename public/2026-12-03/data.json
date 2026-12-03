@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 03",
+  "dateSub": "THURSDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Tech *companies* issue urgent call for advanced security over AI threat",
+      "desc": "Major tech firms are calling for encryption upgrades after a warning from US security agency the…",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Scientists grow potatoes in simulated Moon soil with *remarkable* results",
+      "desc": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and…\nNASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed…\nThe potatoes maintained their nutritional quality and showed no significant increase in naturally…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: IEX incorporates wholly-owned subsidiary for mineral trading\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Tech *companies* issue urgent call for advanced security over AI threat",
+      "desc": "Major tech firms are calling for encryption upgrades after a warning from US security agency the…",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Pro Ref admits VAR error over *Gyokeres* handball",
+      "desc": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
