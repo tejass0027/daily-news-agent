@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 05",
+  "dateSub": "SATURDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Five killed in *explosion* at Russian nuclear centre, officials say",
+      "desc": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development…",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Eagles hunting *human-sized* baboons could rewrite the story of our evolution",
+      "desc": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our…\nThe findings suggest that deadly threats from above may have helped shape the evolution of human…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI *concerns*",
+      "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and…",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Fernandes needs to show calmness and manners with officials - *Pochettino*",
+      "desc": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
