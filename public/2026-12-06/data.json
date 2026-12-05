@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 06",
+  "dateSub": "SUNDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "US *military* executes Fort Hood attacker by firing squad",
+      "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a…",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Popular joint pain supplement *glucosamine* linked to faster Alzheimer’s progression",
+      "desc": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement,…\nThe findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Keep AI under human control or risk *extinction,* Anthropic investor warns",
+      "desc": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he…",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Hamilton *'ecstatic'* for Hadjar after stellar Abu Dhabi pole",
+      "desc": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the…",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
