@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 07",
+  "dateSub": "MONDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Crowds gather on Bondi Beach to mark *anniversary* of mass shooting",
+      "desc": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah…",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Popular joint pain supplement *glucosamine* linked to faster Alzheimer’s progression",
+      "desc": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement,…\nThe findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Hits, *misses* and hidden gems - the games that made 2026",
+      "desc": "These are the games that caught our attention, and what they told us about the wider video game…",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "The powerful figures and detail behind Man City *deception* - over 958 pages",
+      "desc": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
