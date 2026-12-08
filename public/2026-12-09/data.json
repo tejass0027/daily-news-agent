@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 09",
+  "dateSub": "WEDNESDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "World on borrowed time with AI safety, *Microsoft* warns",
+      "desc": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\"…",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Scientists discover how to destroy nearly *indestructible* “forever chemicals”",
+      "desc": "Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles…\nThe system removed more than 90% of six tested PFAS compounds while chemically dismantling much of…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Venture Catalysts launches Rs 300-cr listed equities investment fund\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "AI warning from doctors as *families* blame ChatGPT for sons' deaths",
+      "desc": "Families of two teenagers want more awareness of what young people may face if they treat AI as a…",
+      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Klitschko predicts victory for *'powerhouse'* Joshua",
+      "desc": "Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-anticipated fight in…",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
