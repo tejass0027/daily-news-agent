@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 08",
+  "dateSub": "TUESDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Eisenkot in talks to broaden *coalition* ahead of vote that would unseat Netanyahu as Israel PM",
+      "desc": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Popular sleep *supplement* linked to a 90% higher risk of heart failure",
+      "desc": "Long-term melatonin use has been linked to a substantially higher risk of heart failure,…\nThe surprising findings raise concerns about the long-term safety of one of the world's most…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start;…\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "'Not good' - *Nvidia's* top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "desc": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last…",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "The *unexpected* and surprising details in the 958-page Man City document",
+      "desc": "The independent commission's report into Manchester City's financial breaches stretched over 958…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
