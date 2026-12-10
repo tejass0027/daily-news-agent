@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 10",
+  "dateSub": "THURSDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with *ultra-Orthodox* party",
+      "desc": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday…",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "One *earthquake* can trigger another thousands of miles away. Now we may know why",
+      "desc": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic…\nSimulations suggest that passing seismic waves can increase fluid pressure inside geological…\nThis vulnerability can persist long after the waves have passed, potentially explaining mysterious…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Positive breakout: These 4 stocks close above their 200 DMA\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "More kids on Instagram and TikTok than before *Australia's* social media ban, survey shows",
+      "desc": "More children reported using eight out of ten platforms than they did before the ban came into…",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "'King of Europe' - Mbappe stars under 'classic *Mourinho'*",
+      "desc": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
