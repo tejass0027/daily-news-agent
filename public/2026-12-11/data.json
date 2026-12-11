@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 11",
+  "dateSub": "FRIDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting *Netanyahu*",
+      "desc": "The former military chief vowed to \"change the course\" of the country after replacing Israel's…",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "NASA’s *Jupiter-bound* Europa Clipper spacecraft reveals a hidden side of Earth",
+      "desc": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that…\nThe encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Ride-hailing company InDrive eyes IPO in early 2027\nUS: US market update unavailable today.",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Government *investigating* breach appearing to expose royals and ex-PMs' passports",
+      "desc": "The security researcher at the centre of the breach has shared redacted documents he says belong to…",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Could Fury-AJ *superfight* signal new era for boxing?",
+      "desc": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a…\nBBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
