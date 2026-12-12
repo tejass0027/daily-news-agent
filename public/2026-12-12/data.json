@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 12",
+  "dateSub": "SATURDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Ukraine and Russia signal support for *Trump-backed* Christmas and New Year ceasefires",
+      "desc": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire…",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Earth may owe its *existence* to giant magnetic storms on dying stars",
+      "desc": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously…\nThe discovery challenges decades of astronomical thinking and could rewrite part of the story of…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Retail investors give SAIL OFS a miss; issue subscribed 16.5%\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Ryanair reports data breach, affecting half a million *passengers*",
+      "desc": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer…",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Joshua outpoints Fury as *anticlimactic* showdown ends in jeers",
+      "desc": "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on…",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
