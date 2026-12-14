@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 14",
+  "dateSub": "MONDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Burnham will call out *Putin* if he joins G20 via video",
+      "desc": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the…",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Fossilized vomit reveals the secret lives of *Jurassic* sea monsters",
+      "desc": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close…\nThe discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: TVS Motor Company among 3 stocks showing RSI Trending Up\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Should India's bank *customers* be worried about their money?",
+      "desc": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Defensive *shambles* and missed chances - Man Utd survival in serious doubt",
+      "desc": "Manchester United are facing up to the real prospect of being bottom of the Premier League on…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
