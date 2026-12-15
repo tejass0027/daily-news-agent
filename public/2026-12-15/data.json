@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 15",
+  "dateSub": "TUESDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin *addresses* G20",
+      "desc": "The US president was pushing back against criticism from European leaders of Russian President…",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Chemistry textbooks may need rewriting after *scientists* challenge a century-old concept",
+      "desc": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be…\nUsing modern computer modeling, an Australian–U.K.\nresearch team discovered that the traditional explanation of how electrons behave inside molecules,…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Pernod Ricard India likely to file papers for $1 billion IPO in December\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Dangerous AI *incident* could be weeks away, warns PM",
+      "desc": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Is *unpredictable* Premier League low on quality or harder than ever?",
+      "desc": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
