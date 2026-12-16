@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 17",
+  "dateSub": "THURSDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Four UN *peacekeepers* killed by Israeli artillery in southern Syria, agency says",
+      "desc": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently”…",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "146,000-year-old *discovery* reveals the hidden genius of ancient humans",
+      "desc": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years,…\nThe findings challenge long-held assumptions about early human innovation and suggest that…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set…\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on *children* and schools",
+      "desc": "Google also said schools would be allowed to use its search engine even if they ban AI - a major…",
+      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Welsh teams 'not a *serious* option' to join Prem",
+      "desc": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief…",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
