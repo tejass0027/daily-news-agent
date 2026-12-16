@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 16",
+  "dateSub": "WEDNESDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but *Zelensky* does not",
+      "desc": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating…",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "A *scorpion* the size of a coffee table roamed Earth before trees existed",
+      "desc": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever…\nThe enormous creature lived 415 million years ago, before trees had even evolved.\nFossil evidence suggests it may have moved between water and land.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Indian bonds tiptoe as oil, US yields turn higher\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "The key *questions* Lutnick could face over Nvidia scandal",
+      "desc": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect…",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Cherki's perfect *response* serves as reminder of magical talent",
+      "desc": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
