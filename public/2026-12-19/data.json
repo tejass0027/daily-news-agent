@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 19",
+  "dateSub": "SATURDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Romania accuses Russia of *attacking* three cargo ships in Nato country's waters",
+      "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Honeybee semen *contains* a secret weapon against a deadly parasite",
+      "desc": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a…\nResearchers at UC Riverside discovered that male honeybees produce protective acids in their…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Nifty stuck in 25,000-26,100 range; consolidation may likely continue\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "007 will return - James Bond game sequel *revealed* to be in the works",
+      "desc": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Emotional Root leads England before *Ackerman* ton",
+      "desc": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test…",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
