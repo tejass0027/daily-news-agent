@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 20",
+  "dateSub": "SUNDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Tens of thousands of Hezbollah *supporters* stage mass protest in central Beirut",
+      "desc": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese…",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Honeybee semen *contains* a secret weapon against a deadly parasite",
+      "desc": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a…\nResearchers at UC Riverside discovered that male honeybees produce protective acids in their…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Crypto outlook 2027: Four structural shifts that could redefine the digital asset…\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "I asked an AI bot to make my phone calls. Here's what *happened*",
+      "desc": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "England begin Fleming era with *statement* win in South Africa",
+      "desc": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a…",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
