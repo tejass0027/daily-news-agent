@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 23",
+  "dateSub": "WEDNESDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first *Christmas* ceasefire",
+      "desc": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically…",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Moon rocks sealed since 1972 reveal a chemical *signature* unlike anything on Earth",
+      "desc": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything…\nIt could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Major Xbox outage *resolved* after gamers were unable to log in and play games",
+      "desc": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "It's four years since a *winter* World Cup in Qatar - what will Saudi Arabia be like?",
+      "desc": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
