@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 24",
+  "dateSub": "THURSDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire *approaches*",
+      "desc": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv…",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Moon rocks sealed since 1972 reveal a chemical *signature* unlike anything on Earth",
+      "desc": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything…\nIt could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Anthropic's *internal* AI agents could cheat safety controls, report says",
+      "desc": "Independent researchers say the vulnerability is theoretical - but if acted on could increase…",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Who is in Ballon d'Or *contention* at halfway point?",
+      "desc": "We are only halfway through the season but some are wondering who might be in the running for the…\nBBC Sport looks at the contenders.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
