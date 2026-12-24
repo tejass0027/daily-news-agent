@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 25",
+  "dateSub": "FRIDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for *extension*",
+      "desc": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart…",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Just 5 *minutes* with AI changed nearly 1 in 3 people’s minds",
+      "desc": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon…\nSurprisingly, the chatbot was most persuasive when people thought they were speaking with a human…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Carlyle-backed Quest Global files for $1.2 billion IPO\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Sale of Meta smart glasses banned in *Netherlands*",
+      "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its…",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Take on BBC Sport's *Christmas* crossword",
+      "desc": "All I want for Christmas is...\nWelcome to BBC Sport's Christmas crossword.\nThere are 30 answers to get.",
+      "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
