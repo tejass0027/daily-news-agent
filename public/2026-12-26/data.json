@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 26",
+  "dateSub": "SATURDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Russia and Ukraine *Christmas* truce holds but Kremlin resists calls to extend it",
+      "desc": "Both sides accused each other of violations but neither reported major strikes on the second of…",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Just 5 *minutes* with AI changed nearly 1 in 3 people’s minds",
+      "desc": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon…\nSurprisingly, the chatbot was most persuasive when people thought they were speaking with a human…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips…\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "China warns of global *economic* chaos over US chip law",
+      "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "66 goals in 10 games - the most *remarkable* day in English football history?",
+      "desc": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
