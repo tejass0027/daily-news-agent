@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 27",
+  "dateSub": "SUNDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Funeral held for *Hezbollah* commander killed in Israeli strike",
+      "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister…",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Just 5 *minutes* with AI changed nearly 1 in 3 people’s minds",
+      "desc": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon…\nSurprisingly, the chatbot was most persuasive when people thought they were speaking with a human…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "German voice actors who fear being dubbed out of *existence* by AI",
+      "desc": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually…",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Captain's dream Atkinson a true *all-rounder* - Agnew",
+      "desc": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the…",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
