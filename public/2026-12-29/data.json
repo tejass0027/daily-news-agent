@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 29",
+  "dateSub": "TUESDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to *Bangladesh*",
+      "desc": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Just 5 *minutes* with AI changed nearly 1 in 3 people’s minds",
+      "desc": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon…\nSurprisingly, the chatbot was most persuasive when people thought they were speaking with a human…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: US stocks drop on China bill jitters, Cuba strikes; chipmakers fall\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Singapore becomes first country to charge *Megaspeed* in Nvidia chip scandal",
+      "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen…",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Stokesian Sonny shows he can *handle* the heat",
+      "desc": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can…",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
