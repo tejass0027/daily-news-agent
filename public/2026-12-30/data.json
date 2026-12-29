@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 30",
+  "dateSub": "WEDNESDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "US defends attack on Cuba after fierce *criticism* from China and Russia at emergency UN meeting",
+      "desc": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Just 5 *minutes* with AI changed nearly 1 in 3 people’s minds",
+      "desc": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon…\nSurprisingly, the chatbot was most persuasive when people thought they were speaking with a human…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "VR *glasses,* new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "desc": "Your guide to five gadgets set to launch next year, alongside some major expected announcements,…",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Fleming is a coach, not a *magician* - he needs time to fix England's top seven",
+      "desc": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys…",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
