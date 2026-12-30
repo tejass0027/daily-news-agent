@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "DEC 31",
+  "dateSub": "THURSDAY · 2026",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "Second 48-hour *ceasefire* between Ukraine and Russia takes effect",
+      "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly…",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Do New Year’s *resolutions* really work? Scientists have a surprising answer",
+      "desc": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s…\nSurprisingly, traditional goal-setting advice made little difference, suggesting that a more…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety *settlement*",
+      "desc": "The firm said it would introduce features such as daily screen-time limits to teens in some US…",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "MBEs for Weston, *Stoecker* and Norris in New Year Honours",
+      "desc": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris…",
+      "link": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
