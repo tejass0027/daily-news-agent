@@ -1,0 +1,43 @@
+{
+  "handle": "@__thedailybrief__",
+  "dateMain": "JAN 01",
+  "dateSub": "FRIDAY · 2027",
+  "coverHeadline": "What you *missed* today",
+  "stories": [
+    {
+      "icon": "🌍",
+      "tag": "World",
+      "title": "At least 31 dead and dozens missing after *avalanche* buries Kashmir village",
+      "desc": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir…",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🔬",
+      "tag": "Science",
+      "title": "Do New Year’s *resolutions* really work? Scientists have a surprising answer",
+      "desc": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s…\nSurprisingly, traditional goal-setting advice made little difference, suggesting that a more…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    },
+    {
+      "icon": "📈",
+      "tag": "Markets",
+      "title": "India *and* US markets today",
+      "desc": "India: Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026\nUS: Jobless claims fall to lowest level since mid-May",
+      "link": ""
+    },
+    {
+      "icon": "💡",
+      "tag": "Tech",
+      "title": "Trump signs *legislation* to ban Chinese cars from US market",
+      "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns…",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "icon": "🏆",
+      "tag": "Sports",
+      "title": "Real Madrid agree to sign Gabriel, 16, on *three-year* deal",
+      "desc": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
